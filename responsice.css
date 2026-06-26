@@ -1,0 +1,190 @@
+/* ==========================
+   Responsive Design
+========================== */
+
+/* Large Tablets */
+
+@media screen and (max-width:1024px){
+
+.navbar{
+padding:15px 30px;
+}
+
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+
+.footer-content{
+grid-template-columns:repeat(2,1fr);
+}
+
+.contact-info{
+grid-template-columns:repeat(2,1fr);
+}
+
+.gallery-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero p{
+font-size:20px;
+}
+
+}
+
+
+/* Tablets */
+
+@media screen and (max-width:768px){
+
+.navbar{
+padding:15px 20px;
+position:relative;
+}
+
+.menu-toggle{
+display:block;
+}
+
+.nav-links{
+
+display:none;
+
+flex-direction:column;
+
+background:#0d6efd;
+
+position:absolute;
+
+top:70px;
+
+right:0;
+
+width:220px;
+
+padding:20px;
+
+border-radius:0 0 10px 10px;
+
+}
+
+.nav-links.active{
+display:flex;
+}
+
+.nav-links li{
+margin:15px 0;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.footer-content{
+grid-template-columns:1fr;
+}
+
+.contact-info{
+grid-template-columns:1fr;
+}
+
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+.hero{
+
+height:70vh;
+
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:35px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.overlay{
+
+padding:30px;
+
+}
+
+section{
+
+padding:50px 20px;
+
+}
+
+}
+
+
+/* Mobile Phones */
+
+@media screen and (max-width:480px){
+
+.logo{
+
+font-size:22px;
+
+}
+
+.hero{
+
+height:60vh;
+
+}
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.btn{
+
+padding:12px 20px;
+
+font-size:15px;
+
+}
+
+.card img{
+
+height:180px;
+
+}
+
+.gallery-grid img{
+
+height:180px;
+
+}
+
+input,
+textarea,
+select{
+
+font-size:15px;
+
+}
+
+}
